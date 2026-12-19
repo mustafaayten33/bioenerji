@@ -1,6 +1,6 @@
 {
-  "surum": "1.6",
+  "surum": "1.7",
   "windows_url": "https://github.com/mustafaayten33/bioenerji/releases/latest/download/MedyaMerkezi.exe",
   "android_url": "https://github.com/mustafaayten33/bioenerji/releases/latest/download/MedyaMerkezi.apk",
-  "notlar": "Üst şerit (tarih, saat, canlı borsa/emtia) ve harita navigasyonu eklendi."
+  "notlar": "Canli test surumu."
 }
