@@ -1,6 +1,6 @@
 {
-  "surum": "1.8",
+  "surum": "1.9",
   "windows_url": "https://github.com/mustafaayten33/bioenerji/releases/latest/download/MedyaMerkezi.exe",
   "android_url": "https://github.com/mustafaayten33/bioenerji/releases/latest/download/MedyaMerkezi.apk",
-  "notlar": "Yan menüye dikey kaydırma eklendi; radyo ve YouTube bölümleri iyileştirildi."
+  "notlar": "İnternet hız testi (kenar widget), alt tarafta ajans kaynaklı son dakika haber şeridi (Anadolu Ajansı, TRT Haber), logoya tıklayınca ana sayfa ve küçük arayüz iyileştirmeleri eklendi."
 }
