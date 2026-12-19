@@ -1,6 +1,6 @@
 {
-  "surum": "1.7",
+  "surum": "1.8",
   "windows_url": "https://github.com/mustafaayten33/bioenerji/releases/latest/download/MedyaMerkezi.exe",
   "android_url": "https://github.com/mustafaayten33/bioenerji/releases/latest/download/MedyaMerkezi.apk",
-  "notlar": "Radyo bölümü (canlı Türkçe istasyonlar, favoriler) ve YouTube izleme bölümü eklendi."
+  "notlar": "Yan menüye dikey kaydırma eklendi; radyo ve YouTube bölümleri iyileştirildi."
 }
