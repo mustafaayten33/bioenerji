@@ -1,2 +1,2 @@
-# bioenerji
-https://raw.githubusercontent.com/**KULLANICIADI**/medya-merkezi/main/surum.json
+[# bioenerji
+(https://github.com/mustafaayten33/bioenerji.git)
